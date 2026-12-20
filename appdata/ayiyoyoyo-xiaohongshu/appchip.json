@@ -1,0 +1,18 @@
+{
+  "id": "ayiyoyoyo-xiaohongshu",
+  "name": "小红书",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-xiaohongshu/update.json",
+  "description": "你的生活兴趣社区",
+  "author": "Chanix@github",
+  "url": "https://www.xiaohongshu.com/explore",
+  "win_title": "小红书",
+  "win_width": 1024,
+  "win_height": 768,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "win_resizable": true,
+  "win_fullscreen": false,
+  "text_select": true
+}

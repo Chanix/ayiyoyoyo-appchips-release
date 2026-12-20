@@ -1,0 +1,17 @@
+{
+  "id": "ayiyoyoyo-musicforprogramming",
+  "name": "music for programming",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-musicforprogramming/update.json",
+  "description": "musicForProgramming();",
+  "author": "Chanix@github",
+  "url": "https://musicforprogramming.net/",
+  "win_title": "music for programming",
+  "win_width": 1150,
+  "win_height": 750,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "win_resizable": true,
+  "win_fullscreen": false
+}

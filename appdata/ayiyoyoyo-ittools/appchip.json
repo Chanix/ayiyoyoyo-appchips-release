@@ -1,0 +1,17 @@
+{
+  "id": "ayiyoyoyo-ittools",
+  "name": "IT Tools",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-ittools/update.json",
+  "description": "助力开发人员和 IT 工作者",
+  "author": "Chanix@github",
+  "url": "https://it-tools.tech/",
+  "win_title": "IT Tools",
+  "win_width": 1024,
+  "win_height": 768,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "win_resizable": true,
+  "win_fullscreen": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "ayiyoyoyo-flomo",
+  "name": "浮墨笔记",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-flomo/update.json",
+  "description": "全平台卡片笔记 App",
+  "author": "Chanix@github",
+  "url": "https://v.flomoapp.com/mine",
+  "win_title": "浮墨笔记",
+  "win_width": 1024,
+  "win_height": 768,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "win_resizable": true,
+  "win_fullscreen": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ayiyoyoyo-deepseek",
+  "name": "深度求索",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-deepseek/update.json",
+  "description": "探索未至之境",
+  "author": "Chanix@github",
+  "url": "https://chat.deepseek.com/",
+  "win_title": "深度求索",
+  "win_width": 1024,
+  "win_height": 768,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "win_resizable": true,
+  "win_fullscreen": false,
+  "text_select": true
+}

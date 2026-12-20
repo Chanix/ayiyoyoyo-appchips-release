@@ -1,0 +1,15 @@
+{
+  "id": "ayiyoyoyo-html5test-local",
+  "name": "HTML5 测试（本地）",
+  "version": "0.0.0.1",
+  "update_url": "https://github.com/Chanix/ayiyoyoyo-appchips-release/releases/download/appchip-ayiyoyoyo-html5test-local/update.json",
+  "description": "HTML5 测试（本地）",
+  "url": "index.html",
+  "win_title": "HTML5 测试（本地）",
+  "win_width": 1024,
+  "win_height": 768,
+  "win_hidden": false,
+  "win_confirm_close": false,
+  "win_on_top": false,
+  "author": "Chanix@github"
+}
